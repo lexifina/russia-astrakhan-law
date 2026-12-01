@@ -2311,12 +2311,21 @@
     },
     {
      "from": "2026-11-24",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-11-29",
+     "status": "replaced",
      "text_as_of": null,
      "units": 70,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region30",
      "sha256": "5ba73b34131162873476b572eee12eeb4b5acf3a06578271fdef4d1f62238cd5"
+    },
+    {
+     "from": "2026-11-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 78,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region30",
+     "sha256": "ee6b8694cb9556f9e1ab2af4ae78bd491b7489fac22ac8ed7ff61328e283417f"
     }
    ]
   }
