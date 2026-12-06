@@ -6,6 +6,6 @@ How global-law watches every country's sources: [global-law WATCHING.md](https:/
 
 | Source | What is read | Folders | How often | Last read | State |
 | --- | --- | --- | --- | --- | --- |
-| [Astrakhan Oblast: Official Internet Portal of Legal Information (region30)](http://publication.pravo.gov.ru/documents/block/region30) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-05 05:26 UTC | watched |
+| [Astrakhan Oblast: Official Internet Portal of Legal Information (region30)](http://publication.pravo.gov.ru/documents/block/region30) | every page of the subject's law-type documents (metadata API), each check | `zakony-<year>/` | daily | 2026-12-06 05:24 UTC | watched |
 
 Sources are read within their robots.txt and terms, with pauses between requests.
