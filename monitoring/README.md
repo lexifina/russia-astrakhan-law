@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Astrakhan Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:24 UTC, Astrakhan Oblast: Official Internet Portal of Legal Information (region30): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 05:23 UTC, Astrakhan Oblast: Official Internet Portal of Legal Information (region30): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Astrakhan Oblast: Official Internet Portal of Legal Information (region30)](http://publication.pravo.gov.ru/documents/block/region30) | `zakony-<year>/` | daily | 2026-12-07 05:24 UTC | no change | watched |
+| [Astrakhan Oblast: Official Internet Portal of Legal Information (region30)](http://publication.pravo.gov.ru/documents/block/region30) | `zakony-<year>/` | daily | 2026-12-08 05:23 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:22](checks/2026-12.md#ru-pravo-astrakhan-20261208t052235z) | pravo-astrakhan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-07 05:24](checks/2026-12.md#ru-pravo-astrakhan-20261207t052414z) | pravo-astrakhan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:24](checks/2026-12.md#ru-pravo-astrakhan-20261206t052437z) | pravo-astrakhan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:26](checks/2026-12.md#ru-pravo-astrakhan-20261205t052633z) | pravo-astrakhan | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
