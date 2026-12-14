@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Astrakhan Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:04 UTC, Astrakhan Oblast: Official Internet Portal of Legal Information (region30): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-14 15:04 UTC, Astrakhan Oblast: Official Internet Portal of Legal Information (region30): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t150421z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 14:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t140418z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 13:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t130430z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 12:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t120424z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 11:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t110419z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 10:34](checks/2026-12.md#ru-pravo-astrakhan-20261214t103400z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 09:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t090413z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 08:04](checks/2026-12.md#ru-pravo-astrakhan-20261214t080417z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-14 05:16](checks/2026-12.md#ru-pravo-astrakhan-20261214t051639z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 15:04](checks/2026-12.md#ru-pravo-astrakhan-20261213t150413z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 14:04](checks/2026-12.md#ru-pravo-astrakhan-20261213t140419z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-13 13:04](checks/2026-12.md#ru-pravo-astrakhan-20261213t130420z) | pravo-astrakhan | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
