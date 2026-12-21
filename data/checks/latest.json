@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-20T16:51:18Z",
+ "generated": "2026-12-21T15:06:57Z",
  "latest": {
   "pravo-astrakhan|russia/astrakhan/acts": {
-   "attempt": 4,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-astrakhan-20261220T164823Z",
+   "check_id": "ru-pravo-astrakhan-20261221T150412Z",
    "commits": null,
    "corpus": "russia/astrakhan/acts",
    "error": "RuntimeError: russia-astrakhan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-20T16:48:25Z",
+   "finished": "2026-12-21T15:04:14Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-astrakhan",
-   "started": "2026-12-20T16:48:23Z",
+   "started": "2026-12-21T15:04:12Z",
    "unexplained": 0,
    "verify": null
   }
